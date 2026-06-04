@@ -1,17 +1,149 @@
 <!DOCTYPE html>
-<html lang="en">
+<html lang="fr">
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>Mon PortFolio</title>
+    <title>Mon Portfolio | Développeur & Créatif</title>
     <link rel="stylesheet" href="style.css">
-    <script src="script.js" defer> 
-
-    </script>
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:wght@300;400;500;600;700&display=swap" rel="stylesheet">
 </head>
 <body>
-    <h1>Soukeyna</h1>
-    <p>Lorem, ipsum dolor sit amet consectetur adipisicing elit. Modi sequi sint necessitatibus maxime explicabo ipsum laborum ex autem velit a, quis rem voluptatum dolorum consequuntur commodi doloribus labore quia cumque?</p>
 
+    <nav class="navbar">
+        <div class="nav-container">
+            <a href="#" class="logo">Mon<span>Portfolio</span></a>
+            <ul class="nav-links">
+                <li><a href="#about">À propos</a></li>
+                <li><a href="#projects">Projets</a></li>
+                <li><a href="#contact">Contact</a></li>
+            </ul>
+            <button class="menu-toggle" id="mobile-menu">
+                <span class="bar"></span>
+                <span class="bar"></span>
+                <span class="bar"></span>
+            </button>
+        </div>
+    </nav>
+
+    <header class="hero">
+        <div class="hero-content">
+            <h1 class="fade-in">Bonjour, je suis <span class="highlight">Soukeyna</span></h1>
+            <p class="subtitle fade-in delay-1">Développeur Full-Stack & Designer d'Expériences</p>
+            <p class="description fade-in delay-2">Je conçois et développe des applications web modernes, épurées et performantes. Bienvenue sur mon espace de création.</p>
+            <div class="hero-buttons fade-in delay-3">
+                <a href="#projects" class="btn btn-primary">Voir mes projets</a>
+                <a href="#contact" class="btn btn-secondary">Me contacter</a>
+            </div>
+        </div>
+    </header>
+
+    <section id="about" class="about-section">
+        <div class="container">
+            <h2 class="section-title">À propos de moi</h2>
+            <div class="about-grid">
+                <div class="about-text">
+                    <p>Passionné par la technologie et le design depuis plusieurs années, j'accompagne les entreprises et les particuliers dans la concrétisation de leurs projets numériques.</p>
+                    <p>Mon objectif est de créer des interfaces utilisateur hautement intuitives tout en garantissant une architecture de code solide, évolutive et optimisée.</p>
+                </div>
+                <div class="skills-box">
+                    <h3>Mes Compétences</h3>
+                    <div class="skills-tags">
+                        <span class="tag">HTML5 / CSS3</span>
+                        <span class="tag">JavaScript (ES6+)</span>
+                        <span class="tag">React / Node.js</span>
+                        <span class="tag">UI/UX Design</span>
+                        <span class="tag">Git & GitHub</span>
+                        <span class="tag">Tailwind CSS</span>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <section id="projects" class="projects-section">
+        <div class="container">
+            <h2 class="section-title">Projets Récents</h2>
+            
+            <div class="filter-container">
+                <button class="filter-btn active" data-filter="all">Tous</button>
+                <button class="filter-btn" data-filter="web">Web</button>
+                <button class="filter-btn" data-filter="design">Design</button>
+            </div>
+
+            <div class="projects-grid">
+                <div class="project-card" data-category="web">
+                    <div class="project-image" style="background: linear-gradient(135deg, #4f46e5, #06b6d4);">
+                        <span class="project-category-tag">Web</span>
+                    </div>
+                    <div class="project-info">
+                        <h3>E-Commerce NextGen</h3>
+                        <p>Une plateforme de commerce électronique ultra-rapide avec un système de paiement sécurisé intégré.</p>
+                        <a href="#" class="project-link">En savoir plus &rarr;</a>
+                    </div>
+                </div>
+
+                <div class="project-card" data-category="design">
+                    <div class="project-image" style="background: linear-gradient(135deg, #f43f5e, #ed64a6);">
+                        <span class="project-category-tag">Design</span>
+                    </div>
+                    <div class="project-info">
+                        <h3>Application Dashboard</h3>
+                        <p>Conception d'une interface d'administration épurée axée sur l'analyse de données complexes.</p>
+                        <a href="#" class="project-link">En savoir plus &rarr;</a>
+                    </div>
+                </div>
+
+                <div class="project-card" data-category="web">
+                    <div class="project-image" style="background: linear-gradient(135deg, #10b981, #3b82f6);">
+                        <span class="project-category-tag">Web</span>
+                    </div>
+                    <div class="project-info">
+                        <h3>SaaS de Productivité</h3>
+                        <p>Outil collaboratif permettant la gestion de tâches en temps réel pour les équipes distantes.</p>
+                        <a href="#" class="project-link">En savoir plus &rarr;</a>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <section id="contact" class="contact-section">
+        <div class="container">
+            <h2 class="section-title">Discutons de votre projet</h2>
+            <p class="contact-subtitle">Une idée ? Un besoin ? N'hésitez pas à m'envoyer un message !</p>
+            
+            <form id="portfolio-contact-form" class="contact-form">
+                <div class="form-group">
+                    <label for="name">Nom complet</label>
+                    <input type="text" id="name" name="name" required placeholder="Votre nom">
+                </div>
+                <div class="form-group">
+                    <label for="email">Adresse Email</label>
+                    <input type="email" id="email" name="email" required placeholder="nom@exemple.com">
+                </div>
+                <div class="form-group">
+                    <label for="message">Message</label>
+                    <textarea id="message" name="message" rows="5" required placeholder="Votre message..."></textarea>
+                </div>
+                <button type="submit" class="btn btn-primary btn-block">Envoyer le message</button>
+                <div id="form-status" class="form-status"></div>
+            </form>
+        </div>
+    </section>
+
+    <footer class="footer">
+        <div class="container footer-content">
+            <p>&copy; 2026 Alexandre. Tous droits réservés.</p>
+            <div class="footer-socials">
+                <a href="#">LinkedIn</a>
+                <a href="#">GitHub</a>
+                <a href="#">Twitter</a>
+            </div>
+        </div>
+    </footer>
+
+    <script src="script.js"></script>
 </body>
 </html>
